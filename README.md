@@ -2,7 +2,7 @@
 
 A responsive four-page website for a sample coffee shop.
 
-**[Live demo](https://reza-sadeqi-git.github.io/business-casual/)**
+**[Live demo](https://reza-sadeqi-git.github.io/business-casual)**
 
 ![screenshot](docs/screenshot.png)
 
