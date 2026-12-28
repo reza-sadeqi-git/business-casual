@@ -2,7 +2,7 @@
 
 A responsive four-page website for a sample coffee shop.
 
-**[Live demo](https://reza-sadeqi-git.github.io/business-casual)**
+**[Live demo](https://reza-sadeqi-git.github.io/business-casual/)**
 
 ![screenshot](docs/screenshot.png)
 
@@ -25,4 +25,4 @@ Open `index.html` in your browser.
 
 ## Credits
 
-Based on the free [Business Casual theme](https://startbootstrap.com/theme/business-casual) by Start Bootstrap, under the MIT License (see `LICENSE`).
+Based on the free [Business Casual theme](https://startbootstrap.com/theme/business-casual/) by Start Bootstrap, under the MIT License (see `LICENSE`).
