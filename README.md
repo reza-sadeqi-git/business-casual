@@ -25,4 +25,4 @@ Open `index.html` in your browser.
 
 ## Credits
 
-Based on the free [Business Casual theme](https://startbootstrap.com/theme/business-casual/) by Start Bootstrap, under the MIT License (see `LICENSE`).
+Based on the free [Business Casual theme](https://startbootstrap.com/theme/business-casual) by Start Bootstrap, under the MIT License (see `LICENSE`).
